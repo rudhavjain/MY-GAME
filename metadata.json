@@ -1,0 +1,6 @@
+{
+  "name": "APEX GP — 3D Formula Racing Simulator",
+  "description": "A full-featured 3D Formula racing simulator featuring 10 teams, 20 drivers, full race weekends, live cockpit telemetry, pit crew stops, dynamic weather, autobrake, 0-1000 damage system, and multi-season career mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
